@@ -1,0 +1,18 @@
+{
+  "name": "trl",
+  "version": "1.0.0",
+  "title": "مكتبة trl للغة APL",
+  "description": "التعلم المعزز للنماذج اللغوية. كلمات عربية للغة APL تلف حزمة trl.",
+  "entry": "trl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "trl"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "trl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-trl"
+}
